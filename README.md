@@ -17,5 +17,5 @@ change, especially at early, high-noise steps. Experiments on
 FLUX.1-Krea-dev show that \textit{SC-Cache} achieves the best
 latency-quality trade-off among the evaluated methods across the
 tested speedup range, on PSNR, FID, and LPIPS. Code is available at
-\url{https://github.com/[YOUR_REPO]}.
+\url{https://github.com/gong428/SC-Cache.git}.
 
